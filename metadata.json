@@ -1,0 +1,6 @@
+{
+  "name": "Medicare AI",
+  "description": "An interactive AI-powered clinical decision support system, health assistant, prescription safety analyzer, and prompt architectural studio.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
